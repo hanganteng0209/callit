@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+devnet-wallet*.json
+scripts/devnet-wallet*.json
+.DS_Store
