@@ -32,8 +32,8 @@ Friend-group markets are small, emotional, and most volatile near 50% and near e
 
 ## Links to fill before submitting
 
-- Live demo: _pending deployment_
-- Public repository: _pending publication_
+- Live demo: https://hanganteng0209.github.io/callit/
+- Public repository: https://github.com/hanganteng0209/callit
 - Demo video (optional): _pending recording_
 - Seeded market: https://pm-amm-devnet.vercel.app/market/100330806543673
 
